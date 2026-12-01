@@ -1,0 +1,98 @@
+{
+  "n_children": 934,
+  "n_families": 205,
+  "n_sons": 481,
+  "n_daughters": 453,
+  "midparent_formula_max_abs_diff": 0.0,
+  "fit": {
+    "n": 934,
+    "mean_midparent": 69.20677301927195,
+    "mean_child": 69.23322055674518,
+    "sd_midparent": 1.8023702216066162,
+    "sd_child": 2.5841253625042113,
+    "slope": 0.7125849916953035,
+    "intercept": 19.917512779548524,
+    "r": 0.49701225336482485,
+    "r2": 0.2470211799947809,
+    "resid_se": 2.2435607026646496,
+    "se_slope_naive": 0.0407523820534248,
+    "ci_slope_naive": [
+      0.6326079287416112,
+      0.7925620546489959
+    ],
+    "se_slope_cluster": 0.05131544025423001,
+    "ci_slope_cluster": [
+      0.6120067287970127,
+      0.8131632545935944
+    ],
+    "slope_check_scipy": 0.7125849916953035,
+    "intercept_check_scipy": 19.917512779548524,
+    "slope_from_r_times_sd_ratio": 0.7125849916953035
+  },
+  "pred_72": {
+    "x0": 72.0,
+    "yhat": 71.22363218161038,
+    "pi": [
+      66.81259914524924,
+      75.63466521797153
+    ],
+    "ci_mean": [
+      70.95781006416455,
+      71.48945429905622
+    ]
+  },
+  "pred_64": {
+    "x0": 64.0,
+    "yhat": 65.52295224804794,
+    "pi": [
+      61.09794206106633,
+      69.94796243502957
+    ],
+    "ci_mean": [
+      65.08231168574683,
+      65.96359281034906
+    ]
+  },
+  "slope_standardised_child_on_parent": 0.497012253364825,
+  "slope_standardised_parent_on_child": 0.4970122533648249,
+  "reverse": {
+    "slope": 0.3466550416773378,
+    "intercept": 45.20672806171713,
+    "naive_inverse_of_forward": 1.4033413721230787
+  },
+  "groups": {
+    "tall_parents_n": 97,
+    "tall_parents_mean_above": 3.2869383209342544,
+    "their_children_mean_above": 2.394284597894,
+    "tall_children_n": 202,
+    "tall_children_mean_above": 3.446343799690453,
+    "their_parents_mean_above": 1.2862566836983547
+  },
+  "sd_fathers": 2.6471931843258214,
+  "sd_sons": 2.6239048634624185,
+  "mean_fathers": 69.3160975609756,
+  "mean_sons": 69.23409563409565,
+  "sons_on_fathers": {
+    "n": 481,
+    "slope": 0.44652260468787547,
+    "intercept": 38.362581032398694,
+    "r": 0.39238349666283573,
+    "r2": 0.15396480845335314
+  },
+  "sim": {
+    "n": 10000,
+    "seed": 1886,
+    "ability_mean": 60,
+    "ability_sd": 10,
+    "noise_sd": 7,
+    "r_mock_final": 0.671333972197447,
+    "r_theory": 0.6711409395973155,
+    "bottom10_mock": 38.35851502463335,
+    "bottom10_final": 45.864348514304986,
+    "top10_mock": 81.39213716803921,
+    "top10_final": 74.73866926415909,
+    "overall_mock": 59.87250476105632,
+    "overall_final": 60.001646643916985,
+    "slope_final_on_mock": 0.66835004485638
+  }
+}
